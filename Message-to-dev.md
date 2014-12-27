@@ -1,5 +1,7 @@
 Hi oli107,
 
+EDIT: See issue #14 of range-bar (from which this project was forked)
+
 Hijacking the Wiki page to send you a message.
 First of all, please enable issues in github for this project :) We don't have any way of contacting you otherwise.
 Your project looks awesome, I'd like to use it, but I'm getting a weird error when adding your maven url to my project:
