@@ -23,3 +23,9 @@ All others are working fine, here is the code snippet with these two identifiers
                 custom:tickStart="13"
                 custom:tickEnd="100"
                 custom:tickHeight="@dimen/filters_range_bar_tick_height" />`
+
+Second, pins are now expanded by default, unlike the 1.0 where we had to touch them to expand.
+
+http://i.imgur.com/EZTcS7o.png
+
+Third, snap to start/end, only works for starting pin.
