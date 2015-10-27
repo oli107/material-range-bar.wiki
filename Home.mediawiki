@@ -8,14 +8,14 @@ __TOC__
 
 Edit <code>build.gradle</code>
 
-```
+```groovy
 repositories {
     mavenCentral()
 }
 
 dependencies {
-http://www.ubuntu.com/desktop/features
-    }
+    compile 'com.appyvet:materialrangebar:1.2'
+}
 ```
 
 ==Class Overview==
